@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>wrs2025_drone_template</name>
+  <version>0.0.0</version>
+  <description>WRS 2025 drone template for Choreonoid.</description>
+  <maintainer email="suzuki.kenta38@jaea.go.jp">Kenta Suzuki</maintainer>
+  <license>Unspecified</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>choreonoid</depend>
+  <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <exec_depend>choreonoid_ros</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
